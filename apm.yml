@@ -1,0 +1,11 @@
+name: maestro-test-harness
+version: 1.0.0
+description: Test Harness for the Maestro real-apm canaries and fixture captures.
+targets:
+- claude
+- codex
+dependencies:
+  apm: []
+  mcp: []
+includes: auto
+scripts: {}
